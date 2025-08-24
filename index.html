@@ -1,0 +1,546 @@
+ <!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <title>Za Kezu - 365 razloga zasto te volim!❤️</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background: linear-gradient(to bottom, #ffe6f2, #fff0f5);
+      position: relative;
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    h1 {
+      font-size: 48px;
+      color: #d63384;
+      animation: heartbeat 1s infinite;
+    }
+
+    #clickCount {
+      font-size: 24px;
+      margin-top: 20px;
+      color: #d63384;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #ff4da6;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    .heart {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background-color: #ff4da6;
+      transform: rotate(-45deg);
+      animation: floatUp 2s forwards;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background-color: #ff4da6;
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -15px; left: 0; }
+    .heart::after { top: 0; left: 15px; }
+
+    @keyframes floatUp {
+      0% { opacity: 1; transform: translate(0, 0) rotate(-45deg) scale(1); }
+      100% { opacity: 0; transform: translate(0, -200px) rotate(-45deg) scale(1.5); }
+    }
+
+    .floating-reason {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 28px;
+      color: #d63384;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 20px;
+      border-radius: 15px;
+      animation: popUp 2s forwards;
+      max-width: 80%;
+    }
+
+    @keyframes popUp {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+      100% { opacity: 1; transform: translate(-50%, -150%) scale(1); }
+    }
+
+  </style>
+</head>
+<body>
+  <h1>❤️ Za Kezu - 365 razloga zasto te volim! ❤️</h1>
+  <p id="clickCount">Klikni ❤️ 20 puta da vidiš razlog dana!</p>
+  <button id="heartButton">Pošalji srce ❤️</button>
+
+  <script>
+    const reasons = [
+    "Kezo, volim te zato što si moje prvo jutro i poslednja misao.",
+"Kezo, volim te zato što tvoj osmeh leči sve moje brige.",
+"Kezo, volim te zato što si najlepši deo mog života.",
+"Kezo, volim te zato što me inspirišeš da budem bolji.",
+"Kezo, volim te zato što tvoje oči govore više od hiljadu reči.",
+"Kezo, volim te zato što me uvek razumeš i kad ćutim.",
+"Kezo, volim te zato što si moja sreća i mir.",
+"Kezo, volim te zato što sa tobom i tišina ima smisao.",
+"Kezo, volim te zato što si nežna i jaka u isto vreme.",
+"Kezo, volim te zato što si moj dom gde god da smo.",
+"Kezo, volim te zato što me tvoj zagrljaj čini nepobedivim.",
+"Kezo, volim te zato što si najlepši poklon koji mi je život dao.",
+"Kezo, volim te zato što znaš kako da me nasmeješ.",
+"Kezo, volim te zato što voliš i moje mane.",
+"Kezo, volim te zato što se osećam sigurno uz tebe.",
+"Kezo, volim te zato što si jedinstvena i neponovljiva.",
+"Kezo, volim te zato što mi ulepšavaš svaki dan.",
+"Kezo, volim te zato što si najbolji deo mog sveta.",
+"Kezo, volim te zato što sa tobom ništa nije nemoguće.",
+"Kezo, volim te zato što si uvek iskrena i prava.",
+"Kezo, volim te zato što si moj oslonac i snaga.",
+"Kezo, volim te zato što tvoj glas smiruje moju dušu.",
+"Kezo, volim te zato što si čudo koje se dogodilo meni.",
+"Kezo, volim te zato što mi daješ razlog da verujem u ljubav.",
+"Kezo, volim te zato što si moj najbolji prijatelj i ljubav.",
+"Kezo, volim te zato što si prelepa unutra i spolja.",
+"Kezo, volim te zato što znaš moje srce bolje od mene.",
+"Kezo, volim te zato što ti si moj zauvek.",
+"Kezo, volim te zato što si moje malo sunce.",
+"Kezo, volim te zato što me motivišeš da sanjam više.",
+"Kezo, volim te zato što tvoj osmeh svetli jače od sunca.",
+"Kezo, volim te zato što si hrabra i divna.",
+"Kezo, volim te zato što si moje utočište.",
+"Kezo, volim te zato što se smeješ mojoj gluposti.",
+"Kezo, volim te zato što znaš sve moje tajne.",
+"Kezo, volim te zato što uvek gledaš svetlo u ljudima.",
+"Kezo, volim te zato što voliš avanture sa mnom.",
+"Kezo, volim te zato što mi činiš život lakšim.",
+"Kezo, volim te zato što voliš život punim srcem.",
+"Kezo, volim te zato što si moj mir u haosu.",
+"Kezo, volim te zato što tvoje ruke sve čine boljim.",
+"Kezo, volim te zato što se tvoje oči sjaje kad me vidiš.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što si moja inspiracija.",
+"Kezo, volim te zato što voliš život i mene.",
+"Kezo, volim te zato što si moja nada u svakom danu.",
+"Kezo, volim te zato što se smeješ i kad ti je teško.",
+"Kezo, volim te zato što veruješ u mene.",
+"Kezo, volim te zato što svaki trenutak sa tobom je čarolija.",
+"Kezo, volim te zato što si moj oslonac.",
+"Kezo, volim te zato što voliš mene takvog kakav jesam.",
+"Kezo, volim te zato što tvoje prisustvo čini sve lepšim.",
+"Kezo, volim te zato što se uvek boriš za nas.",
+"Kezo, volim te zato što mi pokazuješ pravu ljubav.",
+"Kezo, volim te zato što si moj svet.",
+"Kezo, volim te zato što me učiš strpljenju.",
+"Kezo, volim te zato što tvoj smeh leči moje rane.",
+"Kezo, volim te zato što si uvek uz mene.",
+"Kezo, volim te zato što tvoje prisustvo me čini srećnim.",
+"Kezo, volim te zato što si moj san koji je postao stvarnost.",
+"Kezo, volim te zato što me voliš svakog dana iznova.",
+"Kezo, volim te zato što si moj najbolji izbor.",
+"Kezo, volim te zato što se tvoje oči smeju mojim šalama.",
+"Kezo, volim te zato što me činiš boljim čovekom.",
+"Kezo, volim te zato što svaki dan sa tobom je nova priča.",
+"Kezo, volim te zato što si moj svetlosni znak.",
+"Kezo, volim te zato što uvek misliš na mene.",
+"Kezo, volim te zato što tvoje srce je čisto i lepo.",
+"Kezo, volim te zato što tvoje ruke su moj dom.",
+"Kezo, volim te zato što si nežna i brižna.",
+"Kezo, volim te zato što uvek znaš šta mi treba.",
+"Kezo, volim te zato što je svaki trenutak sa tobom vredan.",
+"Kezo, volim te zato što voliš bezuslovno.",
+"Kezo, volim te zato što tvoj glas umiruje moje misli.",
+"Kezo, volim te zato što se smeješ mojim ludostima.",
+"Kezo, volim te zato što si moj mir.",
+"Kezo, volim te zato što si moj najveći oslonac.",
+"Kezo, volim te zato što svaki trenutak sa tobom je radost.",
+"Kezo, volim te zato što tvoj zagrljaj vraća snagu.",
+"Kezo, volim te zato što tvoj osmeh je moj lek.",
+"Kezo, volim te zato što sa tobom sve je lakše.",
+"Kezo, volim te zato što veruješ u mene više nego ja sam.",
+"Kezo, volim te zato što si moja snaga.",
+"Kezo, volim te zato što sa tobom je sve moguće.",
+"Kezo, volim te zato što tvoje oči me prate sa ljubavlju.",
+"Kezo, volim te zato što tvoje ruke su moj dom.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje.",
+"Kezo, volim te zato što si nežna i pažljiva.",
+"Kezo, volim te zato što uvek znaš šta mi treba.",
+"Kezo, volim te zato što me podržavaš u svemu.",
+"Kezo, volim te zato što sa tobom ništa nije teško.",
+"Kezo, volim te zato što tvoje prisustvo čini sve lepšim.",
+"Kezo, volim te zato što te volim svakog dana više.",
+"Kezo, volim te zato što si moj najbolji prijatelj i ljubav.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dar.",
+"Kezo, volim te zato što tvoj osmeh greje i najtmurniji dan.",
+"Kezo, volim te zato što svaki tvoj pogled me čini srećnim.",
+"Kezo, volim te zato što tvoje reči uvek imaju smisao.",
+"Kezo, volim te zato što tvoje ruke me smiruju.",
+"Kezo, volim te zato što me voliš i kada nisam savršen.",
+"Kezo, volim te zato što sa tobom sve probleme lakše rešavam.",
+"Kezo, volim te zato što svaki trenutak sa tobom je posebna priča.",
+"Kezo, volim te zato što me tvoje oči gledaju sa ljubavlju.",
+"Kezo, volim te zato što tvoj smeh je muzika za moje uši.",
+"Kezo, volim te zato što tvoja nežnost čini sve boljim.",
+"Kezo, volim te zato što se uvek trudiš da me razveseliš.",
+"Kezo, volim te zato što tvoj zagrljaj daje sigurnost.",
+"Kezo, volim te zato što sa tobom ništa nije teško.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju.",
+"Kezo, volim te zato što svaki tvoj dodir mi daje radost.",
+"Kezo, volim te zato što tvoj osmeh uvek osvetljava moj dan.",
+"Kezo, volim te zato što tvoje ruke pružaju toplinu.",
+"Kezo, volim te zato što tvoj glas me smiruje.",
+"Kezo, volim te zato što sa tobom svaki trenutak je posebna priča.",
+"Kezo, volim te zato što tvoje oči zrače ljubavlju.",
+"Kezo, volim te zato što tvoj smeh me uvek raduje.",
+"Kezo, volim te zato što si moja snaga kada sam slab.",
+"Kezo, volim te zato što se smeješ mojim šalama.",
+"Kezo, volim te zato što svaki dan sa tobom je avantura.",
+"Kezo, volim te zato što tvoje prisustvo čini svet lepšim.",
+"Kezo, volim te zato što me voliš bezuslovno.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što sa tobom život ima smisao.",
+"Kezo, volim te zato što tvoje oči me prate sa ljubavlju.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me raduje.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen.",
+"Kezo, volim te zato što tvoje ruke me uvek podržavaju.",
+"Kezo, volim te zato što tvoj dodir daje sreću.",
+"Kezo, volim te zato što tvoje reči uvek imaju smisao.",
+"Kezo, volim te zato što tvoj glas greje moju dušu.",
+"Kezo, volim te zato što sa tobom sve probleme lakše rešavam.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje.",
+"Kezo, volim te zato što tvoje prisustvo daje snagu.",
+"Kezo, volim te zato što svaki dan sa tobom je nova prilika za sreću.",
+"Kezo, volim te zato što tvoj smeh čini moj svet svetlijim.",
+"Kezo, volim te zato što tvoj zagrljaj pruža sigurnost.",
+"Kezo, volim te zato što sa tobom ništa nije teško.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju.",
+"Kezo, volim te zato što svaki tvoj dodir mi daje radost.",
+"Kezo, volim te zato što tvoj osmeh greje moje srce.",
+"Kezo, volim te zato što sa tobom svaki dan je poseban.",
+"Kezo, volim te zato što tvoje prisustvo osvetljava moj svet.",
+"Kezo, volim te zato što svaki trenutak sa tobom je čarolija.",
+"Kezo, volim te zato što tvoje reči me inspirišu.",
+"Kezo, volim te zato što tvoj dodir me smiruje.",
+"Kezo, volim te zato što tvoje ruke me uvek grle sa ljubavlju.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me raduje.",
+"Kezo, volim te zato što sa tobom život je lepši.",
+"Kezo, volim te zato što tvoj glas mi daje sigurnost.",
+"Kezo, volim te zato što tvoje prisustvo čini dan lepšim.",
+"Kezo, volim te zato što sa tobom sve izgleda bolje.",
+"Kezo, volim te zato što tvoje oči govore ljubav bez reči.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen.",
+"Kezo, volim te zato što tvoje ruke me uvek podržavaju.",
+"Kezo, volim te zato što tvoj dodir daje sreću.",
+"Kezo, volim te zato što tvoj smeh osvetljava moj svet.",
+"Kezo, volim te zato što sa tobom je svaki trenutak posebna priča.",
+"Kezo, volim te zato što tvoj osmeh greje moju dušu.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje.",
+"Kezo, volim te zato što tvoje prisustvo daje mir.",
+"Kezo, volim te zato što tvoj osmeh me svakog dana razveseljava.",
+"Kezo, volim te zato što tvoje ruke pružaju utehu.",
+"Kezo, volim te zato što tvoj glas me smiruje i u najtežim trenucima.",
+"Kezo, volim te zato što sa tobom svaki trenutak je čarolija.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju i toplinom.",
+"Kezo, volim te zato što tvoj smeh me uvek oraspoloži.",
+"Kezo, volim te zato što si moj oslonac i snaga.",
+"Kezo, volim te zato što svaki dan sa tobom je nova avantura.",
+"Kezo, volim te zato što tvoje prisustvo čini svet lepšim.",
+"Kezo, volim te zato što me voliš bezuslovno i iskreno.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što sa tobom život ima smisao.",
+"Kezo, volim te zato što tvoje oči prate svaki moj korak sa ljubavlju.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću i sigurnost.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me raduje.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen.",
+"Kezo, volim te zato što tvoje ruke uvek pružaju podršku.",
+"Kezo, volim te zato što tvoj dodir daje toplinu i mir.",
+"Kezo, volim te zato što tvoje reči uvek imaju smisao.",
+"Kezo, volim te zato što tvoj glas greje moje srce.",
+"Kezo, volim te zato što sa tobom sve probleme lakše rešavam.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i osvežava.",
+"Kezo, volim te zato što tvoje prisustvo daje snagu i mir.",
+"Kezo, volim te zato što svaki dan sa tobom je nova prilika za sreću.",
+"Kezo, volim te zato što tvoj smeh čini moj svet svetlijim.",
+"Kezo, volim te zato što tvoj zagrljaj pruža sigurnost i ljubav.",
+"Kezo, volim te zato što sa tobom ništa nije teško.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju i pažnjom.",
+"Kezo, volim te zato što svaki tvoj dodir me ispunjava radošću.",
+"Kezo, volim te zato što tvoj osmeh greje moje srce i dušu.",
+"Kezo, volim te zato što sa tobom svaki dan je poseban i jedinstven.",
+"Kezo, volim te zato što tvoje prisustvo osvetljava moj svet.",
+"Kezo, volim te zato što svaki trenutak sa tobom je čarolija i sreća.",
+"Kezo, volim te zato što tvoje reči me inspirišu i podstiču.",
+"Kezo, volim te zato što tvoj dodir me smiruje i osnažuje.",
+"Kezo, volim te zato što tvoje ruke me uvek grle sa ljubavlju i toplinom.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i ohrabruje.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me inspiriše.",
+"Kezo, volim te zato što sa tobom život je lepši i jednostavniji.",
+"Kezo, volim te zato što tvoj glas mi daje sigurnost i mir.",
+"Kezo, volim te zato što tvoje prisustvo čini svaki dan lepšim.",
+"Kezo, volim te zato što sa tobom sve izgleda bolje i lakše.",
+"Kezo, volim te zato što tvoje oči govore ljubav bez reči.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen i jedinstven.",
+"Kezo, volim te zato što tvoje ruke me uvek podržavaju i štite.",
+"Kezo, volim te zato što tvoj dodir daje sreću i spokoj.",
+"Kezo, volim te zato što tvoj smeh osvetljava moj svet i dan.",
+"Kezo, volim te zato što sa tobom je svaki trenutak posebna priča.",
+"Kezo, volim te zato što tvoj osmeh greje moju dušu i srce.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću i spokoj.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i osnažuje.",
+"Kezo, volim te zato što tvoje prisustvo daje mir i sigurnost.",
+"Kezo, volim te zato što tvoj osmeh svakog dana osvetljava moj svet.",
+"Kezo, volim te zato što tvoje ruke pružaju utehu i sigurnost.",
+"Kezo, volim te zato što tvoj glas smiruje moje misli.",
+"Kezo, volim te zato što sa tobom svaki trenutak je dragocen.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju i toplinom.",
+"Kezo, volim te zato što tvoj smeh me uvek raduje.",
+"Kezo, volim te zato što si moj oslonac i snaga.",
+"Kezo, volim te zato što svaki dan sa tobom je nova avantura.",
+"Kezo, volim te zato što tvoje prisustvo čini sve lepšim.",
+"Kezo, volim te zato što me voliš iskreno i bezuslovno.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što sa tobom život ima smisao.",
+"Kezo, volim te zato što tvoje oči me prate sa ljubavlju.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću i mir.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me raduje.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen.",
+"Kezo, volim te zato što tvoje ruke uvek pružaju podršku.",
+"Kezo, volim te zato što tvoj dodir daje toplinu i spokoj.",
+"Kezo, volim te zato što tvoje reči uvek imaju smisao.",
+"Kezo, volim te zato što tvoj glas greje moje srce.",
+"Kezo, volim te zato što sa tobom sve probleme lakše rešavam.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i osvežava.",
+"Kezo, volim te zato što tvoje prisustvo daje snagu i mir.",
+"Kezo, volim te zato što svaki dan sa tobom je nova prilika za sreću.",
+"Kezo, volim te zato što tvoj smeh čini moj svet svetlijim.",
+"Kezo, volim te zato što tvoj zagrljaj pruža sigurnost i ljubav.",
+"Kezo, volim te zato što sa tobom ništa nije teško.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju i pažnjom.",
+"Kezo, volim te zato što svaki tvoj dodir me ispunjava radošću.",
+"Kezo, volim te zato što tvoj osmeh greje moje srce i dušu.",
+"Kezo, volim te zato što sa tobom svaki dan je poseban i jedinstven.",
+"Kezo, volim te zato što tvoje prisustvo osvetljava moj svet.",
+"Kezo, volim te zato što svaki trenutak sa tobom je čarolija i sreća.",
+"Kezo, volim te zato što tvoje reči me inspirišu i podstiču.",
+"Kezo, volim te zato što tvoj dodir me smiruje i osnažuje.",
+"Kezo, volim te zato što tvoje ruke me uvek grle sa ljubavlju i toplinom.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i ohrabruje.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me inspiriše.",
+"Kezo, volim te zato što sa tobom život je lepši i jednostavniji.",
+"Kezo, volim te zato što tvoj glas mi daje sigurnost i mir.",
+"Kezo, volim te zato što tvoje prisustvo čini svaki dan lepšim.",
+"Kezo, volim te zato što sa tobom sve izgleda bolje i lakše.",
+"Kezo, volim te zato što tvoje oči govore ljubav bez reči.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen i jedinstven.",
+"Kezo, volim te zato što tvoje ruke me uvek podržavaju i štite.",
+"Kezo, volim te zato što tvoj dodir daje sreću i spokoj.",
+"Kezo, volim te zato što tvoj smeh osvetljava moj svet i dan.",
+"Kezo, volim te zato što sa tobom je svaki trenutak posebna priča.",
+"Kezo, volim te zato što tvoj osmeh greje moju dušu i srce.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću i spokoj.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i osnažuje.",
+"Kezo, volim te zato što tvoje prisustvo daje mir i sigurnost.",
+"Kezo, volim te zato što sa tobom je život lepši i vedriji.",
+"Kezo, volim te zato što svaki tvoj osmeh osvetljava moj svet.",
+"Kezo, volim te zato što tvoje ruke pružaju utehu i sigurnost.",
+"Kezo, volim te zato što tvoj glas me umiruje kad je teško.",
+"Kezo, volim te zato što sa tobom svaki trenutak je dragocen.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju i pažnjom.",
+"Kezo, volim te zato što tvoj smeh me uvek raduje.",
+"Kezo, volim te zato što si moj oslonac i snaga.",
+"Kezo, volim te zato što svaki dan sa tobom je nova avantura.",
+"Kezo, volim te zato što tvoje prisustvo čini svet lepšim.",
+"Kezo, volim te zato što me voliš iskreno i bezuslovno.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što sa tobom život ima smisao.",
+"Kezo, volim te zato što tvoje oči me prate sa ljubavlju.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću i mir.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me raduje.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen.",
+"Kezo, volim te zato što tvoje ruke uvek pružaju podršku.",
+"Kezo, volim te zato što tvoj dodir daje toplinu i mir.",
+"Kezo, volim te zato što tvoje reči uvek imaju smisao.",
+"Kezo, volim te zato što tvoj glas greje moje srce.",
+"Kezo, volim te zato što sa tobom sve probleme lakše rešavam.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i osvežava.",
+"Kezo, volim te zato što tvoje prisustvo daje snagu i mir.",
+"Kezo, volim te zato što svaki dan sa tobom je nova prilika za sreću.",
+"Kezo, volim te zato što tvoj smeh čini moj svet svetlijim.",
+"Kezo, volim te zato što tvoj zagrljaj pruža sigurnost i ljubav.",
+"Kezo, volim te zato što sa tobom ništa nije teško.",
+"Kezo, volim te zato što tvoje oči sijaju ljubavlju i pažnjom.",
+"Kezo, volim te zato što svaki tvoj dodir me ispunjava radošću.",
+"Kezo, volim te zato što tvoj osmeh greje moje srce i dušu.",
+"Kezo, volim te zato što sa tobom svaki dan je poseban i jedinstven.",
+"Kezo, volim te zato što tvoje prisustvo osvetljava moj svet.",
+"Kezo, volim te zato što svaki trenutak sa tobom je čarolija i sreća.",
+"Kezo, volim te zato što tvoje reči me inspirišu i podstiču.",
+"Kezo, volim te zato što tvoj dodir me smiruje i osnažuje.",
+"Kezo, volim te zato što tvoje ruke me uvek grle sa ljubavlju i toplinom.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i ohrabruje.",
+"Kezo, volim te zato što tvoj osmeh nikad ne prestaje da me inspiriše.",
+"Kezo, volim te zato što sa tobom život je lepši i jednostavniji.",
+"Kezo, volim te zato što tvoj glas mi daje sigurnost i mir.",
+"Kezo, volim te zato što tvoje prisustvo čini svaki dan lepšim.",
+"Kezo, volim te zato što sa tobom sve izgleda bolje i lakše.",
+"Kezo, volim te zato što tvoje oči govore ljubav bez reči.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen i jedinstven.",
+"Kezo, volim te zato što tvoje ruke me uvek podržavaju i štite.",
+"Kezo, volim te zato što tvoj dodir daje sreću i spokoj.",
+"Kezo, volim te zato što tvoj smeh osvetljava moj svet i dan.",
+"Kezo, volim te zato što sa tobom je svaki trenutak posebna priča.",
+"Kezo, volim te zato što tvoj osmeh greje moju dušu i srce.",
+"Kezo, volim te zato što tvoj zagrljaj vraća sreću i spokoj.",
+"Kezo, volim te zato što svaki tvoj pogled me raduje i osnažuje.",
+"Kezo, volim te zato što tvoje prisustvo daje mir i sigurnost.",
+"Kezo, volim te zato što sa tobom je život lepši i vedriji.",
+"Kezo, volim te zato što tvoja iskrenost čini svet lepšim.",
+"Kezo, volim te zato što se uvek trudiš da me nasmeješ.",
+"Kezo, volim te zato što tvoje reči imaju moć da me uteše.",
+"Kezo, volim te zato što sa tobom svaki dan je avantura.",
+"Kezo, volim te zato što tvoje oči vide najbolje u meni.",
+"Kezo, volim te zato što tvoj smeh je zarazan i ispunjava prostor radošću.",
+"Kezo, volim te zato što tvoj dodir briše sve moje brige.",
+"Kezo, volim te zato što sa tobom se osećam voljeno i sigurno.",
+"Kezo, volim te zato što tvoje srce je veliko i nežno.",
+"Kezo, volim te zato što tvoja podrška daje snagu mojim danima.",
+"Kezo, volim te zato što me uvek inspirišeš da budem bolji.",
+"Kezo, volim te zato što tvoj osmeh osvetljava i najtmurniji dan.",
+"Kezo, volim te zato što tvoje prisustvo unosi mir u moj život.",
+"Kezo, volim te zato što svaki tvoj zagrljaj me podseća na dom.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što sa tobom ništa nije nemoguće.",
+"Kezo, volim te zato što tvoje oči zrače toplinom i ljubavlju.",
+"Kezo, volim te zato što tvoje srce voli iskreno i duboko.",
+"Kezo, volim te zato što tvoj smeh čini sve trenutke lepšim.",
+"Kezo, volim te zato što tvoje prisustvo menja svet na bolje.",
+"Kezo, volim te zato što uvek znaš kako da me usrećiš.",
+"Kezo, volim te zato što tvoji zagrljaji leče moju tugu.",
+"Kezo, volim te zato što si moj najbolji prijatelj i ljubav.",
+"Kezo, volim te zato što tvoj glas donosi spokoj i radost.",
+"Kezo, volim te zato što tvoje reči su nežne i pune ljubavi.",
+"Kezo, volim te zato što sa tobom svaki trenutak postaje posebna priča.",
+"Kezo, volim te zato što tvoje ruke pružaju utehu i sigurnost.",
+"Kezo, volim te zato što tvoj osmeh uvek vraća sreću u moj život.",
+"Kezo, volim te zato što tvoje prisustvo čini svet toplijim.",
+"Kezo, volim te zato što tvoje srce razume moje misli bez reči.",
+"Kezo, volim te zato što tvoj dodir donosi mir i radost.",
+"Kezo, volim te zato što sa tobom osećam bezuslovnu ljubav.",
+"Kezo, volim te zato što svaki tvoj pogled me podseća koliko sam srećan.",
+"Kezo, volim te zato što tvoje reči inspirišu i motivišu.",
+"Kezo, volim te zato što tvoje oči uvek sijaju iskrenošću.",
+"Kezo, volim te zato što tvoj smeh osvetljava moje dane.",
+"Kezo, volim te zato što tvoje prisustvo unosi radost u moj život.",
+"Kezo, volim te zato što tvoje ruke uvek pružaju toplinu.",
+"Kezo, volim te zato što sa tobom svaki izazov postaje lakši.",
+"Kezo, volim te zato što tvoje srce voli duboko i iskreno.",
+"Kezo, volim te zato što tvoj osmeh leči svaku tugu.",
+"Kezo, volim te zato što tvoje reči uvek imaju moć utehe.",
+"Kezo, volim te zato što tvoj zagrljaj daje sigurnost i mir.",
+"Kezo, volim te zato što sa tobom svaki dan je sreća.",
+"Kezo, volim te zato što tvoje oči zrače ljubavlju i dobrotom.",
+"Kezo, volim te zato što tvoj smeh je muzika za moju dušu.",
+"Kezo, volim te zato što tvoje prisustvo menja moj svet na bolje.",
+"Kezo, volim te zato što tvoj glas donosi spokoj i radost.",
+"Kezo, volim te zato što tvoje reči greju moje srce.",
+"Kezo, volim te zato što sa tobom osećam istinsku sreću.",
+"Kezo, volim te zato što svaki tvoj dodir podseća na ljubav.",
+"Kezo, volim te zato što tvoje ruke me uvek grle nežno i toplo.",
+"Kezo, volim te zato što tvoj osmeh me inspiriše i raduje.",
+"Kezo, volim te zato što tvoje prisustvo čini moj svet svetlijim.",
+"Kezo, volim te zato što svaki trenutak sa tobom je dragocen.",
+"Kezo, volim te zato što svaki tvoj osmeh čini dan lepšim.",
+"Kezo, volim te zato što tvoje ruke daju osećaj sigurnosti.",
+"Kezo, volim te zato što tvoj glas umiruje i raduje.",
+"Kezo, volim te zato što sa tobom svaki trenutak je dragocen.",
+"Kezo, volim te zato što tvoje oči sijaju iskrenom ljubavlju.",
+"Kezo, volim te zato što tvoj smeh osvetljava moj svet.",
+"Kezo, volim te zato što tvoj dodir briše sve brige.",
+"Kezo, volim te zato što sa tobom se osećam voljeno i srećno.",
+"Kezo, volim te zato što tvoje srce voli iskreno i duboko.",
+"Kezo, volim te zato što tvoj osmeh daje snagu i inspiraciju.",
+"Kezo, volim te zato što tvoje prisustvo menja moj svet na bolje.",
+"Kezo, volim te zato što svaki tvoj zagrljaj donosi mir.",
+"Kezo, volim te zato što tvoje reči greju moju dušu.",
+"Kezo, volim te zato što sa tobom ništa nije nemoguće.",
+"Kezo, volim te zato što svaki trenutak sa tobom je čarolija."
+    ];
+
+    const startDate = new Date("2025-08-31");
+    startDate.setHours(0,0,0,0);
+    const today = new Date();
+    today.setHours(0,0,0,0);
+
+    const clickCountElement = document.getElementById("clickCount");
+    const heartButton = document.getElementById("heartButton");
+    let clickCounter = 0;
+    const targetClicks = 20;
+
+    heartButton.addEventListener("click", () => {
+
+      if (today < startDate) {
+        // Ako je pre početnog datuma
+        const msg = document.createElement("div");
+        msg.classList.add("floating-reason");
+        msg.textContent = "Kezo, strpi se do rođendana ❤️";
+        document.body.appendChild(msg);
+        setTimeout(() => msg.remove(), 2500);
+        return; // dalje se ne radi klikanje
+      }
+
+      // Kreiramo srce koje leti
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.style.left = Math.random() * (window.innerWidth - 30) + "px";
+      heart.style.top = window.innerHeight - 60 + "px";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 2000);
+
+      clickCounter++;
+
+      if (clickCounter < targetClicks) {
+        clickCountElement.textContent = `Klikni ❤️ ${targetClicks - clickCounter} puta da vidiš razlog dana!`;
+      } else {
+        // Prikaz razloga dana
+        const diffDays = Math.floor((today - startDate) / (1000*60*60*24));
+        const todayReasonIndex = diffDays % reasons.length;
+
+        const floatingReason = document.createElement("div");
+        floatingReason.classList.add("floating-reason");
+        floatingReason.textContent = reasons[todayReasonIndex];
+        document.body.appendChild(floatingReason);
+        clickCountElement.textContent = "Sada vidiš razlog dana ❤️";
+      }
+    });
+  </script>
+</body>
+</html>
